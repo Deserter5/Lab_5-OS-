@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ClassDLL/ClassDLL.vcxproj" Id="a8df05a7-5504-4bcd-adc8-05a0f18dcb45" />
+  <Project Path="Lab_5(OS)/Lab_5(OS).vcxproj" Id="12dd3937-3395-44c1-b804-7a051b6cb806" />
+  <Project Path="MainApp/MainApp.vcxproj" Id="ad8e13bf-3de0-427d-ad86-6f57c6e3b9c3" />
+</Solution>
